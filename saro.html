@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Portfolio | Saravana Kumar</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<!-- BACKGROUND -->
+<div class="particles-container" id="particles-js"></div>
+
+<!-- NAVBAR -->
+<header>
+    <nav>
+        <div class="logo">☰</div>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="resume.pdf" download>Resume</a></li>
+        </ul>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+    <div class="terminal">
+        <div class="terminal-header">
+            <span></span><span></span><span></span>
+  
+      </div>
+      <tr>
+<div class="hero-image"><td>
+      <img width="220px" src="image/profile.jpg"></td></div></tr>
+        <div class="terminal-content">
+            <span class="cmd">$ whoami</span>
+            <h1>Saravana Kumar</h1>
+          <div class="text-carousel">
+    <span class="role"></span>
+</div>
+
+
+            <span class="cmd">$ education</span>
+            <p>BCA</p>
+
+            <span class="cmd">$ hobbies</span>
+            <p>Security Researcher, Gamer, Blogger, Traveller, Cricket</p>
+
+            <span class="cmd">$ resume.pdf</span>
+            <a class="download-btn" href="resume.pdf" download>
+                ⬇ Download Resume
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="skills-section">
+    <h2 class="title">Technical Skills</h2>
+
+    <div class="skills-grid">
+        <div class="skill-box">
+            <h3><i class="fa-solid fa-shield-halved"></i> Cyber Security</h3>
+            <ul>
+                <li>Penetration Testing</li>
+                <li>Vulnerability Assessment</li>
+                <li>Security Auditing</li>
+                <li>Incident Response</li>
+                <li>Ethical Hacking</li>
+                 <li>Networking</li>
+                  <li>Linux</li>
+                   <li>Windows server</li>
+                    <li>Hardware</li>
+                     <li>Python</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact-section">
+    <h2 class="title">Established Connection</h2>
+
+    <form class="contact-form">
+        <input type="text" placeholder="Name" required>
+        <a style="color:rgb(26, 215, 26)" href="https://wa.me/+917092371211?text=Hello saro">Chat with me</a><br>
+        <br>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+<script>
+    var colors = [ ['#00ff9d', '#202020'], ['#00ff9d', '#202020'], ['#00ff9d', '#202020'], ['#00ff9d', '#202020'] ];
+                    for (var i = 1; i <= 4; i++) {
+                        Circles.create({
+                            id: 'circles-' + i,
+                            percentage: 60 + (i * 5),
+                            radius: 80,
+                            width: 10,
+                            number: 1,
+                            text: '',
+                            colors: colors[i - 1]
+                        });
+                    }
+    </script>
+<!-- FOOTER -->
+<footer>
+    Secured with 💻 by Saravana Kumar © 2025
+</footer>
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>
