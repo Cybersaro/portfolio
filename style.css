@@ -1,4 +1,4 @@
-/* RESET */
+/* ================= RESET ================= */
 * {
     margin: 0;
     padding: 0;
@@ -6,18 +6,18 @@
     font-family: "Courier New", monospace;
 }
 
-/* BODY */
+/* ================= BODY ================= */
 body {
     background: #050505;
     color: #d6ffd6;
 }
 
-/* NAVBAR */
+/* ================= NAVBAR ================= */
 header {
     position: fixed;
     top: 0;
     width: 100%;
-    background: rgba(0,0,0,0.8);
+    background: rgba(0, 0, 0, 0.8);
     border-bottom: 2px solid #00ff66;
     z-index: 100;
 }
@@ -49,7 +49,7 @@ nav ul li a:hover {
     text-shadow: 0 0 10px #00ff66;
 }
 
-/* HERO */
+/* ================= HERO ================= */
 .hero {
     min-height: 100vh;
     display: flex;
@@ -57,27 +57,28 @@ nav ul li a:hover {
     align-items: center;
     padding-top: 90px;
 }
-.hero-image img {
-    width: 250px;
-    height: 220px;
-    margin-left:310px;
-    align-items:center;
-    padding:40px;
-    padding-bottom:5px;
-    margin-top: 20;
 
-
+.hero-image {
+    display: flex;
+    align-items: center;
 }
 
+.hero-image img {
+    width: 180px;
+    height: 120px;
+    margin-left: 180px;
+    border-radius: 10px;
+    padding: 10px 0 0 10px;
+}
 
-
+/* ================= TERMINAL ================= */
 .terminal {
     width: 90%;
     max-width: 900px;
     background: #000;
     border: 2px solid #00ff66;
     border-radius: 8px;
-    box-shadow: 0 0 30px rgba(0,255,102,0.4);
+    box-shadow: 0 0 30px rgba(0, 255, 102, 0.4);
 }
 
 /* TERMINAL HEADER */
@@ -95,8 +96,8 @@ nav ul li a:hover {
     background: #ff5555;
 }
 
-.terminal-header span:nth-child(2){ background:#ffaa00; }
-.terminal-header span:nth-child(3){ background:#00ff66; }
+.terminal-header span:nth-child(2) { background: #ffaa00; }
+.terminal-header span:nth-child(3) { background: #00ff66; }
 
 /* TERMINAL CONTENT */
 .terminal-content {
@@ -120,8 +121,7 @@ p {
     margin: 5px 0 10px;
 }
 
-
-/* TYPING TEXT CAROUSEL */
+/* ================= TYPING TEXT ================= */
 .text-carousel {
     margin-top: 6px;
     font-size: 16px;
@@ -132,7 +132,6 @@ p {
     overflow: hidden;
 }
 
-/* Blinking cursor */
 .text-carousel::after {
     content: "|";
     margin-left: 5px;
@@ -144,8 +143,7 @@ p {
     25%, 75% { opacity: 0; }
 }
 
-
-/* BUTTON */
+/* ================= BUTTON ================= */
 .download-btn {
     display: inline-block;
     margin-top: 10px;
@@ -161,7 +159,7 @@ p {
     box-shadow: 0 0 15px #00ff66;
 }
 
-/* SKILLS */
+/* ================= SKILLS ================= */
 .skills-section {
     padding: 100px 20px;
 }
@@ -175,7 +173,7 @@ p {
 
 .skills-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 30px;
 }
 
@@ -183,7 +181,7 @@ p {
     background: #000;
     border: 2px solid #00ff66;
     padding: 25px;
-    box-shadow: 0 0 20px rgba(0,255,102,0.3);
+    box-shadow: 0 0 20px rgba(0, 255, 102, 0.3);
 }
 
 .skill-box h3 {
@@ -196,7 +194,7 @@ p {
     margin-bottom: 8px;
 }
 
-/* CONTACT */
+/* ================= CONTACT ================= */
 .contact-section {
     padding: 100px 20px;
     text-align: center;
@@ -235,7 +233,7 @@ p {
     box-shadow: 0 0 20px #00ff66;
 }
 
-/* FOOTER */
+/* ================= FOOTER ================= */
 footer {
     border-top: 2px solid #00ff66;
     padding: 20px;
@@ -243,8 +241,27 @@ footer {
     color: #00ff66;
 }
 
-/* RESPONSIVE */
-@media(max-width:768px){
-    h1 { font-size: 28px; }
-    nav ul { gap: 10px; }
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .hero-image {
+        justify-content: center;
+        margin-bottom: 20px;
+    }
+
+    .hero-image img {
+        width: 140px;
+        margin-left: 0;
+    }
 }
